@@ -38,7 +38,7 @@
 
 ## `>` Telemetry
 
-<img src="https://raw.githubusercontent.com/akhtaralamx/akhtaralamx/main/assets/telemetry.svg?v=2" alt="Coding telemetry" width="100%" />
+<img src="https://raw.githubusercontent.com/akhtaralamx/akhtaralamx/main/assets/telemetry-v2.svg" alt="Coding telemetry" width="100%" />
 
 <p align="center"><img src="https://raw.githubusercontent.com/akhtaralamx/akhtaralamx/main/assets/divider.svg" alt="" width="100%" /></p>
 
